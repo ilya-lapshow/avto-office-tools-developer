@@ -1,7 +1,7 @@
 {
   "id": "AS45-50677ADCEACB3F42F430",
   "holder": "AutoStudio.io",
-  "edition": "AS-1.0",
+  "edition": "AS-Free-1.0",
   "product": "AutoStudio.io · Разработчик офисных инструментов",
   "agent": "avto-office-tools-developer",
   "version": "2026.12.15.2",
@@ -10,6 +10,11 @@
   "transfer": false,
   "redistribution": false,
   "sublicensing": false,
-  "licensee": "individual-order",
-  "terms_sha256": "dfcd0b176231bd6aa6c3e4bcad6deffd510841dfa736a008abbce8829a8a7250"
+  "licensee": "public",
+  "terms_sha256": "edf24e45deb696ca4aaed48793d1aa325ca0555a471d851b66dffc02ddccf893",
+  "personal_use": true,
+  "business_use": true,
+  "fee_required": false,
+  "attribution": true,
+  "resale": false
 }
